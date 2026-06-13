@@ -1,0 +1,6 @@
+crewai
+langchain_google_genai
+streamlit
+python-dotenv
+crewai-tools
+litellm
